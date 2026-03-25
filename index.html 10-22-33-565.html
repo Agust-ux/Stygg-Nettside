@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verdens Styggeste Nettside</title>
+    <style>
+        body {
+            font-family: "Comic Sans MS", cursive, sans-serif;
+            margin: 0;
+            overflow-x: scroll;
+            overflow-y: scroll;
+            animation: blink 0.4s infinite;
+            cursor: wait;
+        }
+
+        @keyframes blink {
+            0% { background-color: #ff0000; color: #00ffff; }
+            20% { background-color: #ffff00; color: #0000ff; }
+            40% { background-color: #00ff40; color: #ff00ff; }
+            60% { background-color: #4000ff; color: #ff8000; }
+            80% { background-color: #c000ff; color: #00ff00; }
+            100% { background-color: #00ffff; color: #ff0000; }
+        }
+
+        h1 {
+            font-size: 72px;
+            text-align: center;
+            text-decoration: underline overline;
+            animation: spin 1s infinite linear;
+            margin: 20px;
+        }
+
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        nav {
+            background-color: magenta;
+            padding: 10px;
+            text-align: center;
+            font-weight: bold;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) ;
+        }
+
+        nav {
+    z-index: 1000;
+}
+
+        nav a {
+            color: lime;
+            text-decoration: blink;
+            margin: 50px;
+            font-size: 30px;
+        }
+
+        nav a:hover {
+            background-color: cyan;
+            color: black;
+        }
+
+        marquee {
+            font-size: 48px;
+            background-color: lime;
+            color: red;
+            font-weight: bold;
+        }
+
+        .content {
+            width: 200%;
+            height: 1500px;
+            position: relative;
+        }
+
+        .popup {
+            position: absolute;
+            top: 200px;
+            left: 50px;
+            background: yellow;
+            border: 5px dashed red;
+            padding: 50px;
+            transform: rotate(-15deg);
+        }
+
+        button {
+            font-size: 40px;
+            background-color: fuchsia;
+            color: navy;
+            border: 10px ridge lime;
+            cursor: none;
+        }
+
+        img {
+            position: absolute;
+            top: 50%;
+            left: 80%;
+            width: 300px;
+            transform: rotate(25deg) scale(1.5);
+        }
+    </style>
+</head>
+<body>
+    <marquee behavior="alternate">VELKOMMEN TIL VERDENS STYGGESTE NETTSIDE!!! 💥💀🤡</marquee>
+
+    <h1>Klikk ingen steder!</h1>
+
+    <nav>
+        <a href="index.html">Hjem</a>
+        <a href="om_meg.html">Om MEG?</a>
+        <a href="ikke_trykk her.html">IKKE TRYKK HER</a>
+        <a href="#">404</a>
+    </nav>
+
+    <div class="content">
+        <div class="popup">
+            <p><strong>Gratulerer!</strong> Du fant den hemmelige meldingen som ikke betyr noe!</p>
+            <button onclick="alert('Du trykket! Nå skjer det ingenting!')">TRYKK HER!</button>
+        </div>
+    </div>
+
+    <img src="IT.avif" alt="smiley">
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IKKE TRYKK HER!</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #ffcccc;
+            color: #000;
+            line-height: 1.6;
+            animation: bgblink 6s infinite;
+        }
+
+        @keyframes bgblink {
+            0% { background-color: #ffcccc; }
+            50% { background-color: #ccffcc; }
+            100% { background-color: #ffcccc; }
+        }
+
+        h1 {
+            text-align: center;
+            color: red;
+            animation: colorblink 2s infinite;
+        }
+
+        @keyframes colorblink {
+            0% { color: red; }
+            50% { color: blue; }
+            100% { color: red; }
+        }
+
+        p {
+            font-size: 18px;
+            margin: 20px auto;
+            width: 80%;
+        }
+
+        button {
+            display: block;
+            margin: 30px auto;
+            padding: 20px;
+            font-size: 24px;
+            background-color: yellow;
+            border: 3px solid red;
+            cursor: pointer;
+            animation: shake 0.5s infinite;
+        }
+
+        @keyframes shake {
+            0% { transform: translate(0px, 0px); }
+            25% { transform: translate(5px, -5px); }
+            50% { transform: translate(-5px, 5px); }
+            75% { transform: translate(5px, 5px); }
+            100% { transform: translate(0px, 0px); }
+        }
+
+        a {
+            color: blue;
+            text-decoration: underline;
+            animation: linkblink 4s infinite;
+        }
+
+        @keyframes linkblink {
+            0% { color: blue; }
+            50% { color: purple; }
+            100% { color: blue; }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>IKKE TRYKK HER!</h1>
+
+    <p>Dette er en frustrerende side som ser ganske vanlig ut, men den har små irritasjonsmomenter: blinkende bakgrunn, farger som endrer seg, og knapper som rister.</p>
+
+    <p>Du kan fortsatt klikke på lenker, men vi har gjort det litt ubehagelig for øynene. For eksempel: <a href="siste.html">denne lenken gjør ingenting</a>.</p>
+
+    <button onclick="alert('Du trykket, men ingenting skjedde!')">TRYKK HER HVIS DU VIL</button>
+
+</body>
+</html>
